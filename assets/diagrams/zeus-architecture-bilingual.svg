@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t d">
+<title id="t">ZEUS-HYBRID — Arquitetura / Architecture</title><desc id="d">Independent environmental energy harvester channels into protected storage and sensors or USB-C</desc>
+<rect width="960" height="600" fill="#f7fafc"/>
+<text x="480" y="49" font-size="27" font-family="Arial" text-anchor="middle" fill="#172c45" font-weight="bold">ZEUS-HYBRID — Arquitectura / Architecture</text>
+<g fill="#e8f2fd" stroke="#3a6f9c" stroke-width="2">
+<rect x="40" y="95" width="410" height="95" rx="14"/><rect x="510" y="95" width="410" height="95" rx="14"/>
+<rect x="40" y="220" width="410" height="95" rx="14"/><rect x="510" y="220" width="410" height="95" rx="14"/>
+</g>
+<g fill="#173b59" font-family="Arial" text-anchor="middle">
+<text x="245" y="131" font-size="20" font-weight="bold">Painel PV / Solar PV</text><text x="245" y="164" font-size="15">80 cm², destacável / detachable, MPPT</text>
+<text x="715" y="131" font-size="20" font-weight="bold">Massa inercial / Inertial mass</text><text x="715" y="164" font-size="15">Bobina / coil; piezo; retificador / rectifier</text>
+<text x="245" y="256" font-size="20" font-weight="bold">Gradiente térmico / Thermal</text><text x="245" y="289" font-size="15">Calor externo / External heat flow</text>
+<text x="715" y="256" font-size="20" font-weight="bold">Ar e RF / Airflow &amp; RF</text><text x="715" y="289" font-size="15">Experimental, sem assumir potência / unproven</text>
+</g>
+<path d="M245 190V340H480 M715 190V340H480 M245 315V340H480 M715 315V340H480 M480 340V367" stroke="#52718c" stroke-width="3" fill="none"/>
+<rect x="215" y="367" width="530" height="75" rx="14" fill="#deeaf7" stroke="#3a6f9c" stroke-width="2"/>
+<text x="480" y="395" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#173b59">Gerenciamento adaptativo / Adaptive PMIC</text>
+<text x="480" y="424" text-anchor="middle" font-family="Arial" font-size="15" fill="#173b59">Canais separados; perdas e consumo medidos / Separate inputs</text>
+<path d="M480 442V468" stroke="#52718c" stroke-width="3"/>
+<rect x="260" y="468" width="440" height="55" rx="12" fill="#e0f5e7" stroke="#358153" stroke-width="2"/>
+<text x="480" y="501" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#246040">Bateria protegida / Protected storage</text>
+<path d="M480 523V549H245 M480 549H715" stroke="#52718c" stroke-width="3" fill="none"/>
+<text x="245" y="580" text-anchor="middle" font-family="Arial" font-size="18" fill="#173b59">ZEUS-SENSOR</text>
+<text x="715" y="580" text-anchor="middle" font-family="Arial" font-size="18" fill="#173b59">ZEUS-POWER (USB-C)</text>
+</svg>

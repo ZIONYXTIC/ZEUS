@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="t d">
+<title id="t">ZEUS-MOTION — massa móvel / moving mass</title><desc id="d">Base-excited spring mass damper with piezo or electromagnetic electrical damping</desc>
+<rect width="900" height="440" fill="#f8fafc"/><text x="450" y="44" text-anchor="middle" font-size="27" font-family="Arial" font-weight="bold" fill="#19334c">ZEUS-MOTION — Modelo / Model</text>
+<rect x="80" y="104" width="740" height="230" rx="22" fill="#eaf0f7" stroke="#697d94" stroke-width="4"/>
+<path d="M120 214H182 l16 -38 30 76 30 -76 30 76 30 -76 16 38H362" fill="none" stroke="#4c84b0" stroke-width="8" stroke-linejoin="round"/>
+<path d="M540 214H562 l16 -38 30 76 30 -76 30 76 30 -76 16 38H780" fill="none" stroke="#4c84b0" stroke-width="8" stroke-linejoin="round"/>
+<rect x="362" y="158" width="178" height="110" rx="12" fill="#244e76"/><text x="451" y="210" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="white">10 g</text><text x="451" y="241" text-anchor="middle" font-family="Arial" font-size="18" fill="white">±5 mm</text>
+<path d="M343 285H557 M343 285l14 -10m-14 10 14 10m200 -10 -14 -10m14 10 -14 10" stroke="#c57b23" stroke-width="4" fill="none"/>
+<text x="450" y="368" text-anchor="middle" font-family="Arial" font-size="19" fill="#19334c">Excitação relativa / Relative external excitation</text>
+<text x="450" y="400" text-anchor="middle" font-family="Arial" font-size="15" fill="#44556a">m x″ + c x′ + k x = −m y″  ·  P_DC = ½ η cₑ (2πfX)²</text></svg>

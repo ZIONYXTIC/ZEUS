@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title">
+<title id="title">ZEUS — balanço energético / energy balance</title>
+<rect width="960" height="480" fill="#ffffff"/><text x="480" y="46" font-size="27" text-anchor="middle" font-weight="bold" font-family="Arial" fill="#19334c">ZEUS — Balanço energético / Energy accounting</text>
+<g font-family="Arial" text-anchor="middle" font-size="18"><rect x="45" y="110" width="245" height="90" rx="12" fill="#edf5ff" stroke="#3871a9" stroke-width="2"/><text x="167" y="146" fill="#19334c">Energia externa</text><text x="167" y="178" fill="#19334c">External input</text>
+<rect x="357" y="110" width="245" height="90" rx="12" fill="#fff1df" stroke="#c68b38" stroke-width="2"/><text x="480" y="146" fill="#19334c">Conversão e perdas</text><text x="480" y="178" fill="#19334c">Conversion / losses</text>
+<rect x="670" y="110" width="245" height="90" rx="12" fill="#e6f6e9" stroke="#4b9862" stroke-width="2"/><text x="792" y="146" fill="#19334c">Energia armazenada</text><text x="792" y="178" fill="#19334c">Stored energy</text></g>
+<g stroke="#335779" stroke-width="5" fill="none"><path d="M290 155H357m-14 -10 14 10 -14 10"/><path d="M602 155H670m-14 -10 14 10 -14 10"/></g>
+<rect x="175" y="278" width="610" height="100" rx="12" fill="#eef1f6" stroke="#63758e" stroke-width="2"/>
+<text x="480" y="318" font-size="20" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#19334c">Energia USB / USB energy = saldo positivo × η descarga × η USB</text>
+<text x="480" y="353" font-size="17" font-family="Arial" text-anchor="middle" fill="#19334c">Subtrair consumo, fugas e calor / Deduct standby, leakage and heat</text>
+<text x="480" y="430" font-size="20" text-anchor="middle" font-family="Arial" fill="#913a31">Tensão ≠ potência útil / Open-circuit voltage ≠ usable power</text>
+</svg>
