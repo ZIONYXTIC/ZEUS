@@ -15,6 +15,8 @@ Projeto de pesquisa da **ZIONYX Tecnologia** para investigar captação de energ
 - **ZEUS-THERMAL** — gradiente real de temperatura e convecção.
 - **ZEUS-GEO** — avaliação crítica de alegações sobre rotação terrestre, órbita, campos estáticos e patentes de Tesla.
 
+**Galeria de imagens / Visual gallery:** [Arte original (prévia) e diagramas](assets/README.md) · [Simulador e testes](src/zeus/hybrid_model.py) · [Cenários](scenarios/energy_budget_2026_11_30.csv)
+
 **Leia primeiro:** [Guia PT](docs/pt/GUIA.md) · [Protocolo experimental](docs/pt/EXPERIMENTOS.md) · [Evidências e referências](docs/pt/REFERENCIAS.md)
 
 ## English
@@ -27,6 +29,8 @@ ZIONYX Tecnologia research on portable **ungrounded** ambient-energy harvesting:
 - **ZEUS-MOTION** — relative-mass movement, resonance and control experiments.
 - **ZEUS-THERMAL** — heat-flow gradients and airflow.
 - **ZEUS-GEO** — critical review of Earth rotation/orbit claims and Tesla patents.
+
+**Visuals:** [Concept artwork preview and technical diagrams](assets/README.md). Full-resolution historical PNGs are preserved in the downloadable transfer archive, not all uploaded individually to GitHub.
 
 **Start here:** [English guide](docs/en/GUIDE.md) · [Experimental protocol](docs/en/EXPERIMENTS.md) · [Evidence and references](docs/en/REFERENCES.md)
 
